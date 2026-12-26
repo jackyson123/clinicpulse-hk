@@ -104,7 +104,7 @@ GET /api/waiting
 - `runtime = nodejs`、`preferredRegion = "hkg1"`、`dynamic = "force-dynamic"`。
 - Server 記憶體 cache **15 分鐘**（`FEED_TTL_MS = 900_000`）；上游 `fetch(..., { cache: "no-store", signal: AbortSignal.timeout(20_000) })`。
 - 上游失敗／格式唔完整（唔係 8×7×4 齊全）→ 自動退回內置官方快照，`source: "snapshot"`；上次成功嘅 live payload 仍在 cache 就優先繼續用。
-- 回應 header：`Cache-Control: public, s-maxage=900, stale-while-revalidate=1800`。
+- 回應 header：本地 `next start` 實測 `Cache-Control: public, s-maxage=900, stale-while-revalidate=1800`；上到 Vercel edge 會被正規化做 `cache-control: public`，重複請求見 `x-vercel-cache: HIT`（15 分鐘記憶體 cache 仍係 server 端實際 TTL）。
 - 本地 E2E／測試可用 `CLINICPULSE_FORCE_SNAPSHOT=1` 強制快照模式。
 
 ```jsonc
@@ -225,7 +225,21 @@ E2E `webServer` 用 `CLINICPULSE_FORCE_SNAPSHOT=1 next start -p 3501`，確保�
 - API route 亦 export `preferredRegion = "hkg1"`。
 - 無需環境變數；Vercel 自動 `next build`。資料快照已跟 repo 打包，上游唔通仍然有官方數據可睇。
 - Live：<https://clinicpulse-hk.vercel.app>
-- 上線實測：`BASE=https://clinicpulse-hk.vercel.app OUT=downloads PREFIX=clinicpulse-hk node scripts/shoot-live.mjs`
+- 上線實測：`BASE=https://clinicpulse-hk.vercel.app OUT=downloads PREFIX=clinicpulse-hk node scripts/shoot-live.mjs` → **LIVE CHECK: ALL OK**
+
+### 上線實測（2026-12-26 11:21–11:22 HKT）
+
+| 項目 | 結果 |
+| --- | --- |
+| Deployment | `dpl_4nL3AarrXAvaVe5F76z2qoEn5yR9`（首次 import，43 秒 build 成功，Production，commit `0e734fd`） |
+| Region | `x-vercel-id: pdx1::hkg1::…` → function 喺 **hkg1** 執行（`vercel.json` 覆蓋帳戶預設） |
+| API `/api/waiting` | 200 · `source: "live"` · `fetchedAt 2026-12-26T03:21:32Z`（11:21 HKT）· 8 專科 × 7 聯網齊全 · **5,474 bytes** · 95 ms · `x-vercel-cache: HIT` · 統計期 2025-10-01→2026-09-30 · 下次更新 2027-01-29 |
+| 桌面 1440×900 | 200 · 0 console／hydration／page error · 0 overflow · 49 pins · 6 tiles · `mode: live` · `brandLeft 70 / brandTop 10` · 截圖 `downloads/clinicpulse-hk-desktop.png` |
+| 平板 980×1400 | 200 · 0 error · 0 overflow · 49 pins · 6 tiles · `mode: live` · 截圖 `downloads/clinicpulse-hk-tablet.png` |
+| 手機 390×844 | 200 · 0 error · 0 overflow · 49 pins · 6 tiles · `mode: live` · `brandLeft 58 / brandTop 11` · 截圖 `downloads/clinicpulse-hk-mobile.png` |
+| 桌面實測操作 | 眼科 → 港島東 25 週最快 ✓ · 第90百分位 tab → 港島東 56 週、中位刻度隱藏 ✓ · 內科 → 港島西 28 週最快 ✓ · 計算機 新界東→港島西 省 9 週（第90 省 37 週）✓ · 撳港島東橫條 → 地圖 8/49 pins ✓ · 撳東區尤德夫人那打素醫院 pin → popup + 所選診所卡（2595 6111、31 週）✓ · 搜「眼科」→ 2/49 ✓ · EN／SC 切換品牌中文名保留 ✓ · Dark 切換 ✓ · 清單 1/5 → 重設 0/5 ✓ |
+
+> 即時數字會隨醫管局更新而變；`fetchedAt` 同 header「更新 HH:MM HKT」會跟每次 15 分鐘 cache 刷新。官方下一期（2027-01-29）公布後，API 會自動抓到新數字，無需改 code。
 
 ---
 

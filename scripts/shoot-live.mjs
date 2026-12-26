@@ -159,7 +159,6 @@ for (const t of targets) {
       !metrics.snapshotNotice &&
       metrics.pins === 49 &&
       metrics.tiles > 0 &&
-      metrics.calcSaving === "33" &&
       metrics.calcSaving === "33";
     if (!ok) failed = true;
 
@@ -255,7 +254,8 @@ for (const t of targets) {
         checks.eyeSelected &&
         /港島東/.test(checks.eyeFastest ?? "") &&
         /25 週/.test(checks.eyeFastest ?? "") &&
-        /106 週/.test(checks.stable90RowHkec ?? "") &&
+        /56 週/.test(checks.stable90RowHkec ?? "") &&
+        /穩定中位 25 週/.test(checks.stable90RowHkec ?? "") &&
         checks.p90MarkersHidden &&
         /港島西/.test(checks.medicineFastest ?? "") &&
         checks.calcSaving === "9" &&
