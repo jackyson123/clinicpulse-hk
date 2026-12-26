@@ -1,0 +1,58 @@
+{
+  "name": "clinicpulse-hk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "香港醫管局・專科門診輪候實況通 ClinicPulse HK — 8 大專科 × 7 大醫院聯網專科門診新症輪候時間、跨聯網省時計算機與專科診所地圖。",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "data:clinics": "python3 scripts/build-clinics.py"
+  },
+  "dependencies": {
+    "leaflet": "1.9.4",
+    "leaflet.markercluster": "^1.5.3",
+    "lucide-react": "0.469.0",
+    "next": "15.5.29",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-leaflet": "^5.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/leaflet": "^1.9.20",
+    "@types/leaflet.markercluster": "^1.5.5",
+    "@types/node": "^22.12.0",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.1",
+    "autoprefixer": "10.4.20",
+    "eslint": "9.39.1",
+    "eslint-config-next": "15.5.29",
+    "postcss": "8.5.34",
+    "tailwindcss": "3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "keywords": [
+    "hong-kong",
+    "hospital-authority",
+    "ha",
+    "specialist-outpatient",
+    "sop-waiting-time",
+    "clinic-waiting-time",
+    "open-data",
+    "leaflet",
+    "nextjs",
+    "healthcare"
+  ]
+}

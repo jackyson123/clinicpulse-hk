@@ -1,0 +1,2594 @@
+[
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "7 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "4 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "4 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "25 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "25 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "53 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "38 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "32 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "33 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "40 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "52 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "52 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "83 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "54 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "79 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "53 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "84 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "耳鼻喉科",
+    "Category": "緊急新症",
+    "Description": "預約新症數目",
+    "Value": "13,720"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "耳鼻喉科",
+    "Category": "緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "13%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "耳鼻喉科",
+    "Category": "半緊急新症",
+    "Description": "預約新症數目",
+    "Value": "15,156"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "耳鼻喉科",
+    "Category": "半緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "15%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症",
+    "Description": "預約新症數目",
+    "Value": "74,718"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "耳鼻喉科",
+    "Category": "穩定新症",
+    "Description": "預約新症百份比",
+    "Value": "72%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "耳鼻喉科",
+    "Category": "總數",
+    "Description": "預約新症數目",
+    "Value": "103,633"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "耳鼻喉科",
+    "Category": "下次更新日期",
+    "Description": "下次更新日期",
+    "Value": "2027年1月29日"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "眼科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "眼科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "眼科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "眼科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "眼科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "眼科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "眼科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "眼科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "7 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "眼科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "眼科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "眼科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "4 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "眼科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "眼科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "4 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "眼科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "25 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "34 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "36 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "62 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "65 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "31 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "42 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "56 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "40 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "99 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "67 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "106 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "71 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "眼科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "97 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "眼科",
+    "Category": "緊急新症",
+    "Description": "預約新症數目",
+    "Value": "43,400"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "眼科",
+    "Category": "緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "29%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "眼科",
+    "Category": "半緊急新症",
+    "Description": "預約新症數目",
+    "Value": "30,973"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "眼科",
+    "Category": "半緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "21%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "眼科",
+    "Category": "穩定新症",
+    "Description": "預約新症數目",
+    "Value": "75,527"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "眼科",
+    "Category": "穩定新症",
+    "Description": "預約新症百份比",
+    "Value": "50%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "眼科",
+    "Category": "總數",
+    "Description": "預約新症數目",
+    "Value": "149,905"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "眼科",
+    "Category": "下次更新日期",
+    "Description": "下次更新日期",
+    "Value": "2027年1月29日"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "婦科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "婦科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "婦科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "婦科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "婦科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "婦科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "婦科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "婦科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "婦科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "婦科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "婦科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "婦科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "婦科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "4 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "婦科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "26 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "26 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "18 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "26 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "54 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "43 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "47 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "29 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "31 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "51 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "79 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "77 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "49 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "婦科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "78 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "婦科",
+    "Category": "緊急新症",
+    "Description": "預約新症數目",
+    "Value": "7,072"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "婦科",
+    "Category": "緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "12%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "婦科",
+    "Category": "半緊急新症",
+    "Description": "預約新症數目",
+    "Value": "8,880"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "婦科",
+    "Category": "半緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "15%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "婦科",
+    "Category": "穩定新症",
+    "Description": "預約新症數目",
+    "Value": "42,319"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "婦科",
+    "Category": "穩定新症",
+    "Description": "預約新症百份比",
+    "Value": "70%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "婦科",
+    "Category": "總數",
+    "Description": "預約新症數目",
+    "Value": "60,210"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "婦科",
+    "Category": "下次更新日期",
+    "Description": "下次更新日期",
+    "Value": "2027年1月29日"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "內科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "內科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "內科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "內科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "內科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "內科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "內科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "內科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "內科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "4 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "內科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "內科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "內科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "內科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "內科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "31 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "28 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "29 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "61 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "37 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "48 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "42 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "72 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "48 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "76 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "99 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "85 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "66 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "內科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "87 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "內科",
+    "Category": "緊急新症",
+    "Description": "預約新症數目",
+    "Value": "9,696"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "內科",
+    "Category": "緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "6%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "內科",
+    "Category": "半緊急新症",
+    "Description": "預約新症數目",
+    "Value": "29,881"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "內科",
+    "Category": "半緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "18%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "內科",
+    "Category": "穩定新症",
+    "Description": "預約新症數目",
+    "Value": "126,155"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "內科",
+    "Category": "穩定新症",
+    "Description": "預約新症百份比",
+    "Value": "75%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "內科",
+    "Category": "總數",
+    "Description": "預約新症數目",
+    "Value": "167,440"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "內科",
+    "Category": "下次更新日期",
+    "Description": "下次更新日期",
+    "Value": "2027年1月29日"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "骨科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "骨科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "骨科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "骨科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "骨科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "骨科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "骨科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "骨科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "骨科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "骨科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "骨科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "4 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "骨科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "骨科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "骨科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "3 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "26 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "22 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "43 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "29 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "32 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "33 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "41 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "52 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "52 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "68 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "64 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "80 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "61 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "骨科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "79 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "骨科",
+    "Category": "緊急新症",
+    "Description": "預約新症數目",
+    "Value": "15,085"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "骨科",
+    "Category": "緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "14%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "骨科",
+    "Category": "半緊急新症",
+    "Description": "預約新症數目",
+    "Value": "18,457"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "骨科",
+    "Category": "半緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "17%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "骨科",
+    "Category": "穩定新症",
+    "Description": "預約新症數目",
+    "Value": "74,572"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "骨科",
+    "Category": "穩定新症",
+    "Description": "預約新症百份比",
+    "Value": "68%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "骨科",
+    "Category": "總數",
+    "Description": "預約新症數目",
+    "Value": "108,894"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "骨科",
+    "Category": "下次更新日期",
+    "Description": "下次更新日期",
+    "Value": "2027年1月29日"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "兒科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "兒科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "兒科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "兒科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "兒科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "兒科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "兒科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "兒科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "兒科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "4 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "兒科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "4 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "兒科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "4 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "兒科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "4 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "兒科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "7 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "兒科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "4 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "13 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "18 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "11 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "11 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "24 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "25 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "21 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "15 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "26 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "33 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "26 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "30 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "30 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "兒科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "30 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "兒科",
+    "Category": "緊急新症",
+    "Description": "預約新症數目",
+    "Value": "2,730"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "兒科",
+    "Category": "緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "10%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "兒科",
+    "Category": "半緊急新症",
+    "Description": "預約新症數目",
+    "Value": "6,482"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "兒科",
+    "Category": "半緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "23%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "兒科",
+    "Category": "穩定新症",
+    "Description": "預約新症數目",
+    "Value": "19,208"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "兒科",
+    "Category": "穩定新症",
+    "Description": "預約新症百份比",
+    "Value": "67%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "兒科",
+    "Category": "總數",
+    "Description": "預約新症數目",
+    "Value": "28,621"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "兒科",
+    "Category": "下次更新日期",
+    "Description": "下次更新日期",
+    "Value": "2027年1月29日"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "精神科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "精神科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "精神科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "精神科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "精神科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "精神科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "精神科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "少於 1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "精神科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "3 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "精神科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "3 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "精神科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "3 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "精神科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "3 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "精神科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "3 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "精神科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "2 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "精神科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "2 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "28 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "45 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "50 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "26 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "58 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "45 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "23 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "68 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "84 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "86 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "73 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "103 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "82 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "精神科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "82 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "精神科",
+    "Category": "緊急新症",
+    "Description": "預約新症數目",
+    "Value": "2,161"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "精神科",
+    "Category": "緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "4%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "精神科",
+    "Category": "半緊急新症",
+    "Description": "預約新症數目",
+    "Value": "9,847"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "精神科",
+    "Category": "半緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "18%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "精神科",
+    "Category": "穩定新症",
+    "Description": "預約新症數目",
+    "Value": "41,762"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "精神科",
+    "Category": "穩定新症",
+    "Description": "預約新症百份比",
+    "Value": "78%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "精神科",
+    "Category": "總數",
+    "Description": "預約新症數目",
+    "Value": "53,779"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "精神科",
+    "Category": "下次更新日期",
+    "Description": "下次更新日期",
+    "Value": "2027年1月29日"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "外科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "外科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "外科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "外科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "外科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "外科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "外科",
+    "Category": "緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "1 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "外科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "7 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "外科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "外科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "6 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "外科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "外科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "外科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "外科",
+    "Category": "半緊急新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "5 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "37 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "28 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "43 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "43 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "39 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "34 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 中位數",
+    "Description": "專科門診新症中位數輪候時間",
+    "Value": "32 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島東醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "85 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "港島西醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "78 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍東醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "88 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍中醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "94 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界東醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "82 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "新界西醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "56 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "九龍西醫院聯網",
+    "specialty": "外科",
+    "Category": "穩定新症 - 最長",
+    "Description": "專科門診新症最長輪候時間",
+    "Value": "98 星期"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "外科",
+    "Category": "緊急新症",
+    "Description": "預約新症數目",
+    "Value": "13,185"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "外科",
+    "Category": "緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "7%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "外科",
+    "Category": "半緊急新症",
+    "Description": "預約新症數目",
+    "Value": "35,882"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "外科",
+    "Category": "半緊急新症",
+    "Description": "預約新症百份比",
+    "Value": "19%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "外科",
+    "Category": "穩定新症",
+    "Description": "預約新症數目",
+    "Value": "138,055"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "外科",
+    "Category": "穩定新症",
+    "Description": "預約新症百份比",
+    "Value": "74%"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "外科",
+    "Category": "總數",
+    "Description": "預約新症數目",
+    "Value": "187,761"
+  },
+  {
+    "date_id_from": 20251001,
+    "date_id_to": 20260930,
+    "cluster": "醫管局合計",
+    "specialty": "外科",
+    "Category": "下次更新日期",
+    "Description": "下次更新日期",
+    "Value": "2027年1月29日"
+  }
+]
