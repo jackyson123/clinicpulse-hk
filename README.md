@@ -33,6 +33,8 @@
 - **橫向對比圖**：按穩定中位數由快到慢排序，每行有中位數橫條、第 90 百分位刻度線、四項數字 chips，並為穩定新症最快聯網加上綠色「⚡ 最短輪候」徽章；
 - **跨聯網省時計算機**：揀「現時所屬聯網」同「比較聯網」（預設推薦最短輪候聯網），即時計出穩定新症中位數／第 90 百分位可慳幾多週（≈ 幾多個月），附醫療須知；
 - **互動香港專科診所地圖（Leaflet）**：49 間醫管局專科門診診所／醫院，按 7 大聯網分色，支援聯網篩選、診所搜尋、點擊睇名稱／地址／電話／所屬聯網及 Google 地圖路線；
+- **季度趨勢**：GitHub Actions 每季把官方新一期存檔入 repo（`src/lib/waiting/history.json`），對比上季 8 專科 × 7 聯網穩定新症中位數升跌週數（升／跌／持平、升跌幅最大聯網、歷期走勢小圖）；註明係官方統計趨勢，唔係個人輪候時間；
+- **我關注嘅專科**：撳專科膠囊旁邊粒星收藏關注專科（存 `localStorage`），一眼睇晒全港穩定中位（7 聯網中位）、最快聯網同季度升跌，撳卡即切換專科；
 - **轉介信準備清單**：5 項可勾選文件／步驟，進度存 `localStorage`；
 - **預約須知**：臨床分流三級、HA Go「預約通」步驟、跨聯網轉介要點、緊急情況提醒、2026-04-01 聯網合併說明；
 - **繁中／简中／English**、**Light／Dark**、手機（390px）／平板（980px）／桌面（1440px）三視口零橫向溢出。
@@ -50,6 +52,8 @@
 | 跨聯網省時計算機 | 兩個下拉（現時所屬／比較聯網），預設「最慢 → 最快」；顯示可省週數、中位數與第 90 百分位各自省幾多、≈ 個月；「在地圖高亮比較聯網」一撳跳去地圖 |
 | Leaflet 診所地圖 | 49 間官方診所（`facility-sop.json` 名稱／地址／座標），7 色標記、hover tooltip、點擊彈出 popup（聯網／地址／電話／此聯網穩定中位數／Google 地圖路線）；下方所選診所卡片有 `tel:` 一撳致電 |
 | 診所搜尋 | 中／簡／英名稱及地址、多字詞、可與聯網篩選疊加；顯示「顯示 X / 49 間診所」 |
+| 季度趨勢 | 每季官方數據由 GitHub Actions（`.github/workflows/archive-history.yml`，2／5／8／11 月 1 日＋8 日重試）自動存檔入 `history.json`；趨勢面板按所選專科列 7 聯網本期 vs 上期穩定中位數、升跌週數 chips、升／跌／持平彙總同歷期 sparkline。今期（2025-10-01 至 2026-09-30）已 seed 存檔，下次官方更新 2027-01-29 公布後自動出現對比；live 新一期未存檔前亦會即時同存檔上期對比。明確註明：官方統計趨勢 ≠ 個人輪候時間 |
+| 我關注嘅專科 | 專科膠囊旁 ☆ 一撳關注／取消，存 `localStorage` key `clinicpulse-hk:favourite-specialties:v1`（只存瀏覽器，唔上傳）；關注卡顯示全港穩定中位（7 聯網中位）、最快聯網、季度升跌（7 聯網中位變化），撳卡切換專科、撳星移除 |
 | 轉介信準備清單 | 醫生轉介信正本、香港身份證、近 3 個月住址證明、舊藥單／化驗報告、HA Go「預約通」遞交新症預約；進度條＋重設，`localStorage` key `clinicpulse-hk:checklist:v1` |
 | 預約須知 | 醫生轉介、臨床分流三級、穩定個案可選聯網（HA FAQ）、跨聯網要點、緊急情況找急症室、2026-04-01 聯網合併；HA Go 四步預約流程 |
 | 三語 | 繁中（預設）／簡中／English 一撳切換，語言偏好存 `localStorage`；左上角中文品牌名**永遠保留** |
@@ -83,6 +87,7 @@
 | `下次更新日期` | `Next Update Date` | `nextUpdate` | `2027年1月29日` → `2027-01-29` |
 
 - `Value` 格式：`「少於 1 星期」` → `0.5` 週（UI 顯示「少於 1 週」／`<1 wk`）；`「26 星期」` → `26`；`date_id_from` / `date_id_to`（`20251001` → `2025-10-01`）作為官方統計區間。
+- 季度歷史存檔：`src/lib/waiting/history.json`（每期 8 專科 × 7 聯網 × 4 指標＋統計區間＋下次更新日），由 `scripts/archive-history.mjs` 抓取醫管局端點產生；GitHub Actions 每季自動跑（醫管局 1／4／7／10 月下旬公布後，2／5／8／11 月 1 日及 8 日各跑一次），同統計期數字相同就唔 commit。手動跑：`npm run data:history`（或 `-- --from-file <snapshot.json>` 離線 seed）。
 - 本期快照：`src/lib/waiting/snapshot/sop-waiting-time-tc.json`（2026-12-26 上午 HKT 從醫管局端點擷取，288 行；8 專科 × 7 聯網 × 4 指標 + 8 專科醫管局合計）。
 
 ### 聯網合併注意（如實標示）
@@ -159,20 +164,26 @@ clinicpulse-hk/
 │  │  ├─ MapPanel.tsx                # 地圖面板：聯網 chips、搜尋、所選診所卡
 │  │  ├─ ClinicsMap.tsx              # Leaflet（client-only dynamic import）
 │  │  ├─ Calculator.tsx              # 跨聯網省時計算機
+│  │  ├─ TrendPanel.tsx              # 季度趨勢（本期 vs 上期穩定中位升跌 + sparkline）
+│  │  ├─ FavouriteSpecialties.tsx    # 我關注嘅專科卡（localStorage）
 │  │  ├─ Checklist.tsx               # 轉介信準備清單（localStorage）
 │  │  ├─ NotesPanel.tsx              # 預約須知 + HA Go 步驟
 │  │  └─ Footer.tsx                  # 資料來源、統計區間、下次更新、免責
 │  └─ lib/
-│     ├─ waiting/{types,clusters,specialties,parse,metrics,feed}.ts
+│     ├─ waiting/{types,clusters,specialties,parse,metrics,feed,history,favourites}.ts
+│     ├─ waiting/history.json        # 每季官方存檔（Actions 自動更新）
 │     ├─ waiting/snapshot/sop-waiting-time-tc.json   # 官方快照後備
 │     ├─ clinics/{index.ts,clinics.json,facility-sop.official.json,hotlines.official.html}
 │     ├─ i18n.ts                     # 繁／簡／英字典
 │     └─ format.ts                   # HKT 時間、千分位、escapeHtml
-├─ tests/{waiting,clinics}.test.ts   # Vitest 單元測試（31 個）
+├─ tests/{waiting,clinics,history}.test.ts   # Vitest 單元測試（44 個）
 ├─ e2e/smoke.spec.ts                 # Playwright E2E（4 場景 × 3 視口 = 12）
 ├─ scripts/
 │  ├─ build-clinics.py               # facility-sop.json + hotline 頁 → clinics.json（可重跑）
+│  ├─ archive-history.mjs            # 每季存檔官方數據入 history.json（無依賴，Actions 用）
 │  └─ shoot-live.mjs                 # 上線 Vercel 後三視口實測 + 下載截圖
+├─ .github/workflows/{ci,archive-history}.yml   # CI（typecheck/lint/test/build）＋每季存檔
+├─ CHANGELOG.md
 ├─ docs/                             # README 截圖
 ├─ public/icon.svg
 ├─ vercel.json                       # regions: ["hkg1"], api maxDuration: 60
@@ -202,8 +213,8 @@ npm run data:clinics
 npx tsc --noEmit       # TypeScript strict
 npm run lint           # ESLint（next/core-web-vitals + next/typescript）
 npm run build          # Next.js production build
-npm test               # Vitest：31 個單元測試（解析、8×7×4 完整性、排序、中位數、省時、診所資料）
-npm run test:e2e       # Playwright：12 個 E2E × 3 視口（1440×900 / 980×1400 / 390×844）
+npm test               # Vitest：44 個單元測試（解析、8×7×4 完整性、排序、中位數、省時、診所資料、季度趨勢對比、關注專科儲存）
+npm run test:e2e       # Playwright：5 場景 × 3 視口 = 15 個 E2E（1440×900 / 980×1400 / 390×844）
 ```
 
 E2E `webServer` 用 `CLINICPULSE_FORCE_SNAPSHOT=1 next start -p 3501`，確保切專科、切換指標即時同確定；live 模式另外對 Vercel 實測（見下）。
@@ -212,9 +223,9 @@ E2E `webServer` 用 `CLINICPULSE_FORCE_SNAPSHOT=1 next start -p 3501`，確保�
 | --- | --- |
 | `npx tsc --noEmit` | ✅ 0 errors |
 | `npm run lint` | ✅ 0 errors / 0 warnings |
-| `npm run build` | ✅ Next.js 15.5.29，First Load JS 133 kB（`/`） |
-| `npm test` | ✅ 2 files · 31 tests passed |
-| `npm run test:e2e` | ✅ 12 passed（4 場景 × desktop／tablet／phone） |
+| `npm run build` | ✅ Next.js 15.5.29，First Load JS 138 kB（`/`，v1.1.0） |
+| `npm test` | ✅ 3 files · 44 tests passed（v1.1.0，含 13 個季度趨勢／關注專科測試） |
+| `npm run test:e2e` | v1.0.0 時 ✅ 12 passed（4 場景 × 3 視口）；v1.1.0 新增第 5 場景（季度趨勢＋關注持久化），本機缺 Playwright headless shell 未能跑全套，改用既有 Chromium 三視口（1440／980／390）實測新功能：趨勢面板、下次更新日、免責字句、星號關注、localStorage reload 保留、零橫向溢出全部 ✅（OSM tile 喺 sandbox 連唔到屬環境問題） |
 | 本機 live API 實測（`next start`，無 snapshot flag） | ✅ `source: "live"`，第一次 1.28s（上游醫管局），第二次 5ms（同 `fetchedAt`，命中 15 分鐘記憶體 cache）；`Cache-Control: public, s-maxage=900, stale-while-revalidate=1800` |
 
 ---
@@ -253,6 +264,7 @@ E2E `webServer` 用 `CLINICPULSE_FORCE_SNAPSHOT=1 next start -p 3501`，確保�
 - **診所電話**：主要係醫院／機構總機（HA Hospital Hotlines）或該診所喺醫管局專科門診名單列出嘅電話；唔係個別醫生直線。每間診所嘅 `phoneSource` 記錄咗出處。
 - **49 間診所**：`facility-sop.json` 備註「目錄包括提供臨床專科及專職醫療服務的診所」；部分並非全部 8 個專科都有，所以地圖診所數量係按聯網列晒目錄，唔會按專科再篩（官方診所目錄冇逐科對應）。
 - **港島聯網拆分**：見上面「聯網合併注意」——地圖按 2026-04-01 之前嘅舊聯網界線把香港島診所拆做港島東／港島西，方便同輪候表對照；官方已合併為香港島醫院聯網。
+- **季度趨勢**：只對比官方統計區間嘅穩定新症中位數，唔係個人輪候時間；2026-12-27 上線時只存檔咗第一期（2025-10-01 至 2026-09-30），要等醫管局 2027-01-29 公布下一期先有升跌對比，介面會如實顯示「已存檔第一期」而唔會作數。關注專科只存瀏覽器 `localStorage`，清瀏覽器資料會消失，唔會上傳。
 - **快照**：`src/lib/waiting/snapshot/sop-waiting-time-tc.json` 為 2026-12-26 上午 HKT 擷取嘅官方快照；只有 live 失敗時才用，UI header 會轉「官方快照」黃色徽章＋顯示提示橫幅。
 - **地圖底圖**：OpenStreetMap 公開 tile，需要網絡；離線或 tile 被擋時圖面會係淡色底，但標記／popup／搜尋仍可用。
 
@@ -265,6 +277,8 @@ E2E `webServer` 用 `CLINICPULSE_FORCE_SNAPSHOT=1 next start -p 3501`，確保�
 - Compare **8 specialties × 7 hospital clusters** across urgent median, semi-urgent median, stable median and the stable **90th percentile** ("The Longest" in HA's dataset) — with a green "shortest wait" badge on the fastest cluster for stable cases.
 - A **cross-cluster time saver** estimates how many weeks (and months) a stable new case could save by moving cluster, plus a 90th-percentile saving and HA referral notes.
 - An interactive **Leaflet map** of all **49 HA specialist outpatient clinics** from `facility-sop.json`, coloured by cluster, with cluster filters, search, clinic name/address/phone popups and Google Maps directions.
+- **Quarterly trend**: GitHub Actions archives each HA release into the repo (`history.json`) and the panel compares stable-median weeks vs last quarter per specialty × cluster (up/down/flat, biggest moves, sparklines) — official statistics, not an individual's wait. The first period (2025-10-01 → 2026-09-30) is seeded; comparisons appear after HA's 2027-01-29 update.
+- **My specialties**: star any specialty to follow it (browser `localStorage` only) with its HK stable median, fastest cluster and quarterly change.
 - A **referral checklist** persisted in `localStorage`, booking notes, HA Go steps, Light/Dark theme and three viewports with zero horizontal overflow.
 
 **Data**: HA open data — `sop-waiting-time-tc.json` (live, server-cached 15 minutes, bundled official snapshot fallback), `facility-sop.json` for clinics, and HA's official hospital hotline list for phone numbers. Figures are official 12-month statistics (2025-10-01 → 2026-09-30; next HA update 2027-01-29), not an individual patient's wait. HA note: the "longest" wait is the 90th percentile. HK East and HK West merged into the Hong Kong Island Cluster on 2026-04-01 while this waiting-time release still uses the legacy 7 clusters; map pins split Hong Kong Island clinics by their legacy cluster so they line up with the chart.

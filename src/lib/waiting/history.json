@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "reportFrom": "2025-10-01",
+      "reportTo": "2026-09-30",
+      "nextUpdate": "2027-01-29",
+      "fetchedAt": "2026-12-27T07:03:00.590Z",
+      "sourceUrl": "https://www.ha.org.hk/opendata/sop/sop-waiting-time-tc.json",
+      "specialties": {
+        "medicine": {
+          "hkec": {
+            "urgentMedian": 1,
+            "semiMedian": 6,
+            "stableMedian": 31,
+            "stable90": 72
+          },
+          "hkwc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 4,
+            "stableMedian": 28,
+            "stable90": 48
+          },
+          "kec": {
+            "urgentMedian": 1,
+            "semiMedian": 5,
+            "stableMedian": 29,
+            "stable90": 76
+          },
+          "kcc": {
+            "urgentMedian": 1,
+            "semiMedian": 6,
+            "stableMedian": 61,
+            "stable90": 99
+          },
+          "ntec": {
+            "urgentMedian": 1,
+            "semiMedian": 6,
+            "stableMedian": 37,
+            "stable90": 85
+          },
+          "ntwc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 6,
+            "stableMedian": 48,
+            "stable90": 66
+          },
+          "kwc": {
+            "urgentMedian": 1,
+            "semiMedian": 6,
+            "stableMedian": 42,
+            "stable90": 87
+          }
+        },
+        "surgery": {
+          "hkec": {
+            "urgentMedian": 1,
+            "semiMedian": 7,
+            "stableMedian": 37,
+            "stable90": 85
+          },
+          "hkwc": {
+            "urgentMedian": 1,
+            "semiMedian": 5,
+            "stableMedian": 28,
+            "stable90": 78
+          },
+          "kec": {
+            "urgentMedian": 1,
+            "semiMedian": 6,
+            "stableMedian": 43,
+            "stable90": 88
+          },
+          "kcc": {
+            "urgentMedian": 1,
+            "semiMedian": 5,
+            "stableMedian": 43,
+            "stable90": 94
+          },
+          "ntec": {
+            "urgentMedian": 1,
+            "semiMedian": 5,
+            "stableMedian": 39,
+            "stable90": 82
+          },
+          "ntwc": {
+            "urgentMedian": 1,
+            "semiMedian": 5,
+            "stableMedian": 34,
+            "stable90": 56
+          },
+          "kwc": {
+            "urgentMedian": 1,
+            "semiMedian": 5,
+            "stableMedian": 32,
+            "stable90": 98
+          }
+        },
+        "ortho": {
+          "hkec": {
+            "urgentMedian": 1,
+            "semiMedian": 5,
+            "stableMedian": 26,
+            "stable90": 52
+          },
+          "hkwc": {
+            "urgentMedian": 1,
+            "semiMedian": 5,
+            "stableMedian": 22,
+            "stable90": 52
+          },
+          "kec": {
+            "urgentMedian": 0.5,
+            "semiMedian": 5,
+            "stableMedian": 43,
+            "stable90": 68
+          },
+          "kcc": {
+            "urgentMedian": 1,
+            "semiMedian": 4,
+            "stableMedian": 29,
+            "stable90": 64
+          },
+          "ntec": {
+            "urgentMedian": 0.5,
+            "semiMedian": 5,
+            "stableMedian": 32,
+            "stable90": 80
+          },
+          "ntwc": {
+            "urgentMedian": 1,
+            "semiMedian": 6,
+            "stableMedian": 33,
+            "stable90": 61
+          },
+          "kwc": {
+            "urgentMedian": 1,
+            "semiMedian": 3,
+            "stableMedian": 41,
+            "stable90": 79
+          }
+        },
+        "eye": {
+          "hkec": {
+            "urgentMedian": 0.5,
+            "semiMedian": 7,
+            "stableMedian": 25,
+            "stable90": 56
+          },
+          "hkwc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 6,
+            "stableMedian": 34,
+            "stable90": 40
+          },
+          "kec": {
+            "urgentMedian": 0.5,
+            "semiMedian": 6,
+            "stableMedian": 36,
+            "stable90": 99
+          },
+          "kcc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 4,
+            "stableMedian": 62,
+            "stable90": 67
+          },
+          "ntec": {
+            "urgentMedian": 0.5,
+            "semiMedian": 6,
+            "stableMedian": 65,
+            "stable90": 106
+          },
+          "ntwc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 4,
+            "stableMedian": 31,
+            "stable90": 71
+          },
+          "kwc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 6,
+            "stableMedian": 42,
+            "stable90": 97
+          }
+        },
+        "ent": {
+          "hkec": {
+            "urgentMedian": 0.5,
+            "semiMedian": 6,
+            "stableMedian": 25,
+            "stable90": 52
+          },
+          "hkwc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 7,
+            "stableMedian": 25,
+            "stable90": 52
+          },
+          "kec": {
+            "urgentMedian": 0.5,
+            "semiMedian": 5,
+            "stableMedian": 53,
+            "stable90": 83
+          },
+          "kcc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 4,
+            "stableMedian": 38,
+            "stable90": 54
+          },
+          "ntec": {
+            "urgentMedian": 0.5,
+            "semiMedian": 5,
+            "stableMedian": 32,
+            "stable90": 79
+          },
+          "ntwc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 5,
+            "stableMedian": 33,
+            "stable90": 53
+          },
+          "kwc": {
+            "urgentMedian": 1,
+            "semiMedian": 4,
+            "stableMedian": 40,
+            "stable90": 84
+          }
+        },
+        "gynae": {
+          "hkec": {
+            "urgentMedian": 0.5,
+            "semiMedian": 6,
+            "stableMedian": 26,
+            "stable90": 29
+          },
+          "hkwc": {
+            "urgentMedian": 1,
+            "semiMedian": 6,
+            "stableMedian": 26,
+            "stable90": 31
+          },
+          "kec": {
+            "urgentMedian": 1,
+            "semiMedian": 5,
+            "stableMedian": 18,
+            "stable90": 51
+          },
+          "kcc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 6,
+            "stableMedian": 26,
+            "stable90": 79
+          },
+          "ntec": {
+            "urgentMedian": 0.5,
+            "semiMedian": 5,
+            "stableMedian": 54,
+            "stable90": 77
+          },
+          "ntwc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 4,
+            "stableMedian": 43,
+            "stable90": 49
+          },
+          "kwc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 6,
+            "stableMedian": 47,
+            "stable90": 78
+          }
+        },
+        "paeds": {
+          "hkec": {
+            "urgentMedian": 1,
+            "semiMedian": 6,
+            "stableMedian": 13,
+            "stable90": 15
+          },
+          "hkwc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 4,
+            "stableMedian": 18,
+            "stable90": 26
+          },
+          "kec": {
+            "urgentMedian": 0.5,
+            "semiMedian": 4,
+            "stableMedian": 11,
+            "stable90": 33
+          },
+          "kcc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 4,
+            "stableMedian": 11,
+            "stable90": 26
+          },
+          "ntec": {
+            "urgentMedian": 1,
+            "semiMedian": 4,
+            "stableMedian": 24,
+            "stable90": 30
+          },
+          "ntwc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 7,
+            "stableMedian": 25,
+            "stable90": 30
+          },
+          "kwc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 4,
+            "stableMedian": 21,
+            "stable90": 30
+          }
+        },
+        "psych": {
+          "hkec": {
+            "urgentMedian": 0.5,
+            "semiMedian": 3,
+            "stableMedian": 28,
+            "stable90": 68
+          },
+          "hkwc": {
+            "urgentMedian": 1,
+            "semiMedian": 3,
+            "stableMedian": 45,
+            "stable90": 84
+          },
+          "kec": {
+            "urgentMedian": 1,
+            "semiMedian": 3,
+            "stableMedian": 50,
+            "stable90": 86
+          },
+          "kcc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 3,
+            "stableMedian": 26,
+            "stable90": 73
+          },
+          "ntec": {
+            "urgentMedian": 1,
+            "semiMedian": 3,
+            "stableMedian": 58,
+            "stable90": 103
+          },
+          "ntwc": {
+            "urgentMedian": 1,
+            "semiMedian": 2,
+            "stableMedian": 45,
+            "stable90": 82
+          },
+          "kwc": {
+            "urgentMedian": 0.5,
+            "semiMedian": 2,
+            "stableMedian": 23,
+            "stable90": 82
+          }
+        }
+      }
+    }
+  ]
+}

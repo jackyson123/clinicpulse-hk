@@ -1,6 +1,6 @@
 {
   "name": "clinicpulse-hk",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "香港醫管局・專科門診輪候實況通 ClinicPulse HK — 8 大專科 × 7 大醫院聯網專科門診新症輪候時間、跨聯網省時計算機與專科診所地圖。",
   "license": "MIT",
@@ -13,7 +13,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
-    "data:clinics": "python3 scripts/build-clinics.py"
+    "data:clinics": "python3 scripts/build-clinics.py",
+    "data:history": "node scripts/archive-history.mjs"
   },
   "dependencies": {
     "leaflet": "1.9.4",

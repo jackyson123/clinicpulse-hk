@@ -1,5 +1,7 @@
 "use client";
 
+import { Star } from "lucide-react";
+import { t } from "@/lib/i18n";
 import { cn } from "@/lib/format";
 import { SPECIALTIES } from "@/lib/waiting/specialties";
 import type { Lang, SpecialtyId } from "@/lib/waiting/types";
@@ -8,9 +10,11 @@ interface SpecialtyPillsProps {
   lang: Lang;
   active: SpecialtyId;
   onChange: (id: SpecialtyId) => void;
+  favourites: SpecialtyId[];
+  onToggleFavourite: (id: SpecialtyId) => void;
 }
 
-export default function SpecialtyPills({ lang, active, onChange }: SpecialtyPillsProps) {
+export default function SpecialtyPills({ lang, active, onChange, favourites, onToggleFavourite }: SpecialtyPillsProps) {
   return (
     <div
       data-testid="specialty-pills"
@@ -20,9 +24,10 @@ export default function SpecialtyPills({ lang, active, onChange }: SpecialtyPill
     >
       {SPECIALTIES.map((s) => {
         const selected = s.id === active;
+        const isFavourite = favourites.includes(s.id);
         return (
+          <span key={s.id} className="inline-flex shrink-0 items-stretch gap-1">
           <button
-            key={s.id}
             type="button"
             role="tab"
             data-testid={`specialty-${s.id}`}
@@ -50,6 +55,22 @@ export default function SpecialtyPills({ lang, active, onChange }: SpecialtyPill
               </span>
             )}
           </button>
+          <button
+            type="button"
+            data-testid={`fav-${s.id}`}
+            aria-pressed={isFavourite}
+            aria-label={t(lang, isFavourite ? "favRemove" : "favAdd", { specialty: s.name[lang] })}
+            onClick={() => onToggleFavourite(s.id)}
+            className={cn(
+              "grid w-8 shrink-0 place-items-center rounded-full border transition-all duration-200 active:scale-90",
+              isFavourite
+                ? "border-amber-300 bg-amber-50 text-amber-500 dark:border-amber-500/40 dark:bg-amber-500/10"
+                : "border-slate-200 bg-white/90 text-slate-300 hover:border-amber-300 hover:text-amber-500 dark:border-night-600 dark:bg-night-800/90 dark:text-slate-600 dark:hover:border-amber-500/40",
+            )}
+          >
+            <Star className="h-3.5 w-3.5" fill={isFavourite ? "currentColor" : "none"} />
+          </button>
+          </span>
         );
       })}
     </div>

@@ -265,3 +265,42 @@ test("繁／简／英、Light／Dark 切換，中文字名保留，清單持久�
   await assertNoOverflow(page);
   expect(problems).toEqual([]);
 });
+
+test("季度趨勢＋我關注嘅專科：星號關注存 localStorage、reload 保留、趨勢面板註明官方統計", async ({ page }) => {
+  const problems = collectProblems(page);
+  await gotoApp(page);
+
+  // Trend panel: first archived period, honest "no previous quarter yet" state.
+  const trend = page.getByTestId("trend-panel");
+  await expect(trend).toBeVisible();
+  await expect(trend).toContainText("季度趨勢");
+  await expect(page.getByTestId("trend-no-previous")).toContainText("2027-01-29");
+  await expect(trend).toContainText("唔係個人輪候時間");
+
+  // Favourites: empty state first, then star eye + medicine.
+  await expect(page.getByTestId("fav-empty")).toBeVisible();
+  await page.getByTestId("fav-eye").click();
+  await expect(page.getByTestId("fav-eye")).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByTestId("fav-card-eye")).toBeVisible();
+  await expect(page.getByTestId("fav-card-eye")).toContainText("眼科");
+  await expect(page.getByTestId("fav-empty")).toHaveCount(0);
+
+  // Persisted in localStorage across reload.
+  const stored = await page.evaluate(() =>
+    window.localStorage.getItem("clinicpulse-hk:favourite-specialties:v1"),
+  );
+  expect(JSON.parse(stored ?? "[]")).toEqual(["eye"]);
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await expect(page.getByTestId("stat-strip")).toBeVisible({ timeout: 60_000 });
+  await expect(page.getByTestId("fav-card-eye")).toBeVisible();
+  await expect(page.getByTestId("fav-eye")).toHaveAttribute("aria-pressed", "true");
+
+  // Card click switches specialty; star on card removes the favourite.
+  await page.getByTestId("fav-view-eye").click();
+  await expect(page.getByTestId("specialty-eye")).toHaveAttribute("aria-selected", "true");
+  await page.getByTestId("fav-remove-eye").click();
+  await expect(page.getByTestId("fav-empty")).toBeVisible();
+
+  await assertNoOverflow(page);
+  expect(problems).toEqual([]);
+});

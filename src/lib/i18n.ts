@@ -201,6 +201,69 @@ const S = {
   step3: { tc: "護士甄別及醫生覆核後收到分流類別及預約日期", sc: "护士甄别及医生复核后收到分流类别及预约日期", en: "After nurse screening and doctor review you receive your triage category and appointment date" },
   step4: { tc: "帶齊清單文件準時到診所登記", sc: "带齐清单文件准时到诊所登记", en: "Bring the checklist documents to the clinic on the day" },
 
+  // Quarterly trend + favourite specialties
+  trendTitle: { tc: "季度趨勢", sc: "季度趋势", en: "Quarterly trend" },
+  trendSubtitle: {
+    tc: "{specialty} · 穩定新症中位數與上季官方統計對比（週）",
+    sc: "{specialty} · 稳定新症中位数与上季官方统计对比（周）",
+    en: "{specialty} · Stable median vs last quarter's official statistics (weeks)",
+  },
+  trendPeriods: {
+    tc: "本期 {from} 至 {to} · 上期 {prevFrom} 至 {prevTo}",
+    sc: "本期 {from} 至 {to} · 上期 {prevFrom} 至 {prevTo}",
+    en: "This period {from} → {to} · Previous {prevFrom} → {prevTo}",
+  },
+  trendThisPeriod: { tc: "本期", sc: "本期", en: "Now" },
+  trendLastPeriod: { tc: "上期", sc: "上期", en: "Prev" },
+  trendChange: { tc: "升跌", sc: "升跌", en: "Change" },
+  trendUp: { tc: "升 {weeks}", sc: "升 {weeks}", en: "▲ {weeks}" },
+  trendDown: { tc: "跌 {weeks}", sc: "跌 {weeks}", en: "▼ {weeks}" },
+  trendFlat: { tc: "持平", sc: "持平", en: "No change" },
+  trendSummary: {
+    tc: "7 個聯網中：{up} 個升、{down} 個跌、{flat} 個持平",
+    sc: "7 个联网中：{up} 个升、{down} 个跌、{flat} 个持平",
+    en: "Of 7 clusters: {up} up, {down} down, {flat} unchanged",
+  },
+  trendBiggestRise: { tc: "升幅最大：{cluster} +{weeks}", sc: "升幅最大：{cluster} +{weeks}", en: "Biggest rise: {cluster} +{weeks}" },
+  trendBiggestFall: { tc: "跌幅最大：{cluster} −{weeks}", sc: "跌幅最大：{cluster} −{weeks}", en: "Biggest fall: {cluster} −{weeks}" },
+  trendNoPrevious: {
+    tc: "已存檔第一期官方統計（{from} 至 {to}）。醫管局下次更新（{next}）公布後，呢度會自動顯示同上季嘅升跌對比。",
+    sc: "已存档第一期官方统计（{from} 至 {to}）。医管局下次更新（{next}）公布后，这里会自动显示与上季的升跌对比。",
+    en: "First official period archived ({from} → {to}). After HA's next update ({next}), quarter-on-quarter changes will appear here automatically.",
+  },
+  trendNoPreviousNoDate: {
+    tc: "已存檔第一期官方統計（{from} 至 {to}）。下一季公布後，呢度會自動顯示升跌對比。",
+    sc: "已存档第一期官方统计（{from} 至 {to}）。下一季公布后，这里会自动显示升跌对比。",
+    en: "First official period archived ({from} → {to}). Quarter-on-quarter changes will appear here after the next release.",
+  },
+  trendDisclaimer: {
+    tc: "趨勢係醫管局官方統計嘅季度變化，唔係個人輪候時間；個別病人實際輪候視乎臨床分流同病情，可長可短。",
+    sc: "趋势是医管局官方统计的季度变化，不是个人轮候时间；个别病人实际轮候视乎临床分流和病情，可长可短。",
+    en: "Trends show quarterly changes in HA official statistics — not an individual's waiting time, which depends on triage and condition.",
+  },
+  trendArchived: {
+    tc: "歷史數據由 GitHub Actions 每季自動存檔入 repo（已存 {n} 期）",
+    sc: "历史数据由 GitHub Actions 每季自动存档入 repo（已存 {n} 期）",
+    en: "History is archived into the repo each quarter by GitHub Actions ({n} period(s) stored)",
+  },
+  favTitle: { tc: "我關注嘅專科", sc: "我关注的专科", en: "My specialties" },
+  favSubtitle: {
+    tc: "撳專科旁邊粒星加入關注 · 只保存在此瀏覽器（localStorage）",
+    sc: "点专科旁边的星加入关注 · 只保存在此浏览器（localStorage）",
+    en: "Tap the star beside a specialty to follow it · stored only in this browser (localStorage)",
+  },
+  favEmpty: {
+    tc: "未有關注專科。撳上面專科膠囊旁邊嘅 ☆，就可以喺度一眼睇晒關注專科嘅中位數、 最快聯網同季度升跌。",
+    sc: "未有关注专科。点上面专科胶囊旁边的 ☆，就可以在这里一眼看完关注专科的中位数、最快联网和季度升跌。",
+    en: "No specialties followed yet. Tap ☆ beside a specialty above to see its median, fastest cluster and quarterly change here.",
+  },
+  favAdd: { tc: "關注{specialty}", sc: "关注{specialty}", en: "Follow {specialty}" },
+  favRemove: { tc: "取消關注{specialty}", sc: "取消关注{specialty}", en: "Unfollow {specialty}" },
+  favMedian: { tc: "全港穩定中位（7 聯網中位）", sc: "全港稳定中位（7 联网中位）", en: "HK stable median (of 7 clusters)" },
+  favFastest: { tc: "最快：{cluster} {weeks}", sc: "最快：{cluster} {weeks}", en: "Fastest: {cluster} {weeks}" },
+  favTrendPending: { tc: "季度升跌：下季公布後顯示", sc: "季度升跌：下季公布后显示", en: "Quarterly change: after next release" },
+  favView: { tc: "查看{specialty}", sc: "查看{specialty}", en: "View {specialty}" },
+
   // Footer
   footerSourceTitle: { tc: "資料來源（醫院管理局開放數據）", sc: "资料来源（医院管理局开放数据）", en: "Data sources (Hospital Authority open data)" },
   footerSourceWaiting: { tc: "專科門診新症輪候時間 JSON（每季更新）", sc: "专科门诊新症轮候时间 JSON（每季更新）", en: "SOP new-case waiting time JSON (quarterly)" },

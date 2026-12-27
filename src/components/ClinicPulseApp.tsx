@@ -10,10 +10,13 @@ import MapPanel from "./MapPanel";
 import Calculator from "./Calculator";
 import Checklist from "./Checklist";
 import NotesPanel from "./NotesPanel";
+import TrendPanel from "./TrendPanel";
+import FavouriteSpecialties from "./FavouriteSpecialties";
 import Footer from "./Footer";
 import { t } from "@/lib/i18n";
 import { formatHktDate } from "@/lib/format";
 import { fastestStable, slowestStable } from "@/lib/waiting/metrics";
+import { FAVOURITES_STORAGE_KEY, parseFavourites, toggleFavourite } from "@/lib/waiting/favourites";
 import type { ClusterId, Lang, MetricKey, SpecialtyId, WaitingFeed } from "@/lib/waiting/types";
 
 const LANG_KEY = "clinicpulse-hk:lang";
@@ -44,6 +47,31 @@ export default function ClinicPulseApp() {
   const [origin, setOrigin] = useState<ClusterId | null>(null);
   const [compare, setCompare] = useState<ClusterId | null>(null);
   const [selectedClinicId, setSelectedClinicId] = useState<string | null>(null);
+  const [favourites, setFavourites] = useState<SpecialtyId[]>([]);
+  const [favouritesHydrated, setFavouritesHydrated] = useState(false);
+
+  // Restore 「我關注嘅專科」 after mount (localStorage only, never sent anywhere).
+  useEffect(() => {
+    try {
+      setFavourites(parseFavourites(window.localStorage.getItem(FAVOURITES_STORAGE_KEY)));
+    } catch {
+      // ignore malformed storage
+    }
+    setFavouritesHydrated(true);
+  }, []);
+
+  useEffect(() => {
+    if (!favouritesHydrated) return;
+    try {
+      window.localStorage.setItem(FAVOURITES_STORAGE_KEY, JSON.stringify(favourites));
+    } catch {
+      // storage may be unavailable (private mode)
+    }
+  }, [favourites, favouritesHydrated]);
+
+  const handleToggleFavourite = useCallback((id: SpecialtyId) => {
+    setFavourites((prev) => toggleFavourite(prev, id));
+  }, []);
 
   // Restore saved language / theme after mount (keeps the first paint deterministic).
   useEffect(() => {
@@ -155,7 +183,7 @@ export default function ClinicPulseApp() {
       />
 
       <main className="mx-auto w-full max-w-[1440px] px-3 pb-10 pt-3 sm:px-5 sm:pt-4">
-        <SpecialtyPills lang={lang} active={specialty} onChange={handleSpecialty} />
+        <SpecialtyPills lang={lang} active={specialty} onChange={handleSpecialty} favourites={favourites} onToggleFavourite={handleToggleFavourite} />
 
         {!feed && !error && (
           <div
@@ -199,6 +227,17 @@ export default function ClinicPulseApp() {
               <StatStrip lang={lang} data={specialtyData} />
             </div>
 
+            <div className="mt-4">
+              <FavouriteSpecialties
+                lang={lang}
+                feed={feed}
+                favourites={favourites}
+                active={specialty}
+                onSelect={handleSpecialty}
+                onToggleFavourite={handleToggleFavourite}
+              />
+            </div>
+
             <div className="mt-4 grid grid-cols-1 gap-4 xl:grid-cols-12">
               <div className="min-w-0 xl:col-span-7">
                 <ClusterChart
@@ -233,6 +272,10 @@ export default function ClinicPulseApp() {
                   onShowMap={showClusterOnMap}
                 />
               </div>
+            </div>
+
+            <div className="mt-4">
+              <TrendPanel lang={lang} feed={feed} specialty={specialty} />
             </div>
 
             <div className="mt-4 grid grid-cols-1 gap-4 lg:grid-cols-12">
