@@ -33,7 +33,7 @@
 - **橫向對比圖**：按穩定中位數由快到慢排序，每行有中位數橫條、第 90 百分位刻度線、四項數字 chips，並為穩定新症最快聯網加上綠色「⚡ 最短輪候」徽章；
 - **跨聯網省時計算機**：揀「現時所屬聯網」同「比較聯網」（預設推薦最短輪候聯網），即時計出穩定新症中位數／第 90 百分位可慳幾多週（≈ 幾多個月），附醫療須知；
 - **互動香港專科診所地圖（Leaflet）**：49 間醫管局專科門診診所／醫院，按 7 大聯網分色，支援聯網篩選、診所搜尋、點擊睇名稱／地址／電話／所屬聯網及 Google 地圖路線；
-- **季度趨勢**：GitHub Actions 每季把官方新一期存檔入 repo（`src/lib/waiting/history.json`），對比上季 8 專科 × 7 聯網穩定新症中位數升跌週數（升／跌／持平、升跌幅最大聯網、歷期走勢小圖）；註明係官方統計趨勢，唔係個人輪候時間；
+- **季度趨勢**：每季把官方新一期存檔入 repo（`src/lib/waiting/history.json`，GitHub Actions workflow 檔案已備妥，待 App workflows 權限開通後啟用，見下），對比上季 8 專科 × 7 聯網穩定新症中位數升跌週數（升／跌／持平、升跌幅最大聯網、歷期走勢小圖）；註明係官方統計趨勢，唔係個人輪候時間；
 - **我關注嘅專科**：撳專科膠囊旁邊粒星收藏關注專科（存 `localStorage`），一眼睇晒全港穩定中位（7 聯網中位）、最快聯網同季度升跌，撳卡即切換專科；
 - **轉介信準備清單**：5 項可勾選文件／步驟，進度存 `localStorage`；
 - **預約須知**：臨床分流三級、HA Go「預約通」步驟、跨聯網轉介要點、緊急情況提醒、2026-04-01 聯網合併說明；
@@ -52,7 +52,7 @@
 | 跨聯網省時計算機 | 兩個下拉（現時所屬／比較聯網），預設「最慢 → 最快」；顯示可省週數、中位數與第 90 百分位各自省幾多、≈ 個月；「在地圖高亮比較聯網」一撳跳去地圖 |
 | Leaflet 診所地圖 | 49 間官方診所（`facility-sop.json` 名稱／地址／座標），7 色標記、hover tooltip、點擊彈出 popup（聯網／地址／電話／此聯網穩定中位數／Google 地圖路線）；下方所選診所卡片有 `tel:` 一撳致電 |
 | 診所搜尋 | 中／簡／英名稱及地址、多字詞、可與聯網篩選疊加；顯示「顯示 X / 49 間診所」 |
-| 季度趨勢 | 每季官方數據由 GitHub Actions（`.github/workflows/archive-history.yml`，2／5／8／11 月 1 日＋8 日重試）自動存檔入 `history.json`；趨勢面板按所選專科列 7 聯網本期 vs 上期穩定中位數、升跌週數 chips、升／跌／持平彙總同歷期 sparkline。今期（2025-10-01 至 2026-09-30）已 seed 存檔，下次官方更新 2027-01-29 公布後自動出現對比；live 新一期未存檔前亦會即時同存檔上期對比。明確註明：官方統計趨勢 ≠ 個人輪候時間 |
+| 季度趨勢 | 每季官方數據由存檔 workflow（`archive-history.yml`，2／5／8／11 月 1 日＋8 日重試）自動存檔入 `history.json`——**workflow 檔案 push 暫被 GitHub App 權限擋住（403，App 缺 workflows 寫入權限），開通權限或人手加入 `.github/workflows/` 後即生效**；在此之前可手動 `npm run data:history` 存檔；趨勢面板按所選專科列 7 聯網本期 vs 上期穩定中位數、升跌週數 chips、升／跌／持平彙總同歷期 sparkline。今期（2025-10-01 至 2026-09-30）已 seed 存檔，下次官方更新 2027-01-29 公布後自動出現對比；live 新一期未存檔前亦會即時同存檔上期對比。明確註明：官方統計趨勢 ≠ 個人輪候時間 |
 | 我關注嘅專科 | 專科膠囊旁 ☆ 一撳關注／取消，存 `localStorage` key `clinicpulse-hk:favourite-specialties:v1`（只存瀏覽器，唔上傳）；關注卡顯示全港穩定中位（7 聯網中位）、最快聯網、季度升跌（7 聯網中位變化），撳卡切換專科、撳星移除 |
 | 轉介信準備清單 | 醫生轉介信正本、香港身份證、近 3 個月住址證明、舊藥單／化驗報告、HA Go「預約通」遞交新症預約；進度條＋重設，`localStorage` key `clinicpulse-hk:checklist:v1` |
 | 預約須知 | 醫生轉介、臨床分流三級、穩定個案可選聯網（HA FAQ）、跨聯網要點、緊急情況找急症室、2026-04-01 聯網合併；HA Go 四步預約流程 |
@@ -87,7 +87,7 @@
 | `下次更新日期` | `Next Update Date` | `nextUpdate` | `2027年1月29日` → `2027-01-29` |
 
 - `Value` 格式：`「少於 1 星期」` → `0.5` 週（UI 顯示「少於 1 週」／`<1 wk`）；`「26 星期」` → `26`；`date_id_from` / `date_id_to`（`20251001` → `2025-10-01`）作為官方統計區間。
-- 季度歷史存檔：`src/lib/waiting/history.json`（每期 8 專科 × 7 聯網 × 4 指標＋統計區間＋下次更新日），由 `scripts/archive-history.mjs` 抓取醫管局端點產生；GitHub Actions 每季自動跑（醫管局 1／4／7／10 月下旬公布後，2／5／8／11 月 1 日及 8 日各跑一次），同統計期數字相同就唔 commit。手動跑：`npm run data:history`（或 `-- --from-file <snapshot.json>` 離線 seed）。
+- 季度歷史存檔：`src/lib/waiting/history.json`（每期 8 專科 × 7 聯網 × 4 指標＋統計區間＋下次更新日），由 `scripts/archive-history.mjs` 抓取醫管局端點產生；GitHub Actions workflow（檔案已備妥，待 App workflows 權限開通後加入 repo）每季自動跑（醫管局 1／4／7／10 月下旬公布後，2／5／8／11 月 1 日及 8 日各跑一次），同統計期數字相同就唔 commit。手動跑：`npm run data:history`（或 `-- --from-file <snapshot.json>` 離線 seed）。
 - 本期快照：`src/lib/waiting/snapshot/sop-waiting-time-tc.json`（2026-12-26 上午 HKT 從醫管局端點擷取，288 行；8 專科 × 7 聯網 × 4 指標 + 8 專科醫管局合計）。
 
 ### 聯網合併注意（如實標示）
@@ -182,7 +182,7 @@ clinicpulse-hk/
 │  ├─ build-clinics.py               # facility-sop.json + hotline 頁 → clinics.json（可重跑）
 │  ├─ archive-history.mjs            # 每季存檔官方數據入 history.json（無依賴，Actions 用）
 │  └─ shoot-live.mjs                 # 上線 Vercel 後三視口實測 + 下載截圖
-├─ .github/workflows/{ci,archive-history}.yml   # CI（typecheck/lint/test/build）＋每季存檔
+├─ .github/workflows/{ci,archive-history}.yml   # CI＋每季存檔（待 App workflows 權限開通後加入）
 ├─ CHANGELOG.md
 ├─ docs/                             # README 截圖
 ├─ public/icon.svg

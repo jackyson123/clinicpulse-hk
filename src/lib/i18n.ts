@@ -242,9 +242,9 @@ const S = {
     en: "Trends show quarterly changes in HA official statistics — not an individual's waiting time, which depends on triage and condition.",
   },
   trendArchived: {
-    tc: "歷史數據由 GitHub Actions 每季自動存檔入 repo（已存 {n} 期）",
-    sc: "历史数据由 GitHub Actions 每季自动存档入 repo（已存 {n} 期）",
-    en: "History is archived into the repo each quarter by GitHub Actions ({n} period(s) stored)",
+    tc: "歷史數據每季存檔入 repo（已存 {n} 期）",
+    sc: "历史数据每季存档入 repo（已存 {n} 期）",
+    en: "History is archived into the repo each quarter ({n} period(s) stored)",
   },
   favTitle: { tc: "我關注嘅專科", sc: "我关注的专科", en: "My specialties" },
   favSubtitle: {
